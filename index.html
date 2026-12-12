@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://moblabs.vercel.app/assets/workspace.png">
   <link rel="canonical" href="https://moblabs.vercel.app/">
   <link rel="icon" href="assets/mob-favicon.png" type="image/png" sizes="32x32">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <title>Mob — Make time for what matters</title>
 </head>
 <body>
@@ -22,60 +22,62 @@
   <header class="site-header wrap">
     <a class="brand" href="./" aria-label="Mob home"><img src="assets/mob-mark.webp" draggable="false" width="32" height="32" alt="">Mob</a>
     <nav aria-label="Main navigation">
-      <a href="#downloads">Downloads</a>
-      <a class="button nav-button app-link" href="https://mckindobsidian-oss.github.io/Mob/">Open Mob <span aria-hidden="true">↗</span></a>
-    </nav>
+      <a href="#features">Features</a><a href="#garden">Garden</a><a href="#downloads">Downloads</a>
+  <a class="button nav-button app-link" href="https://usemob.netlify.app/">Open Mob <span aria-hidden="true">↗</span></a>
+
   </header>
 
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy wrap">
         <h1 id="hero-title">Make room<br>to <em>focus.</em></h1>
-        <p>Start with one task. Give it your full attention. See what you grew along the way.</p>
+        <p>Plan your tasks, start a focus timer, and grow a virtual garden with every session.</p>
         <div class="actions">
-          <a class="button primary app-link" href="https://mckindobsidian-oss.github.io/Mob/">Open Mob</a>
-          <a class="text-link" href="#downloads">Get the apps</a>
+          <a class="button primary app-link" href="https://usemob.netlify.app/">Start focusing <span>→</span></a>
+          <a class="text-link" href="#downloads"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Download</a>
         </div>
       </div>
-      <figure class="hero-plate">
-        <img class="hero-art" draggable="false" src="assets/mob-ribbon.svg" width="280" height="200" alt="">
-        <figcaption>Tasks, Pomodoro, and screen time in one workspace.</figcaption>
-      </figure>
+      <a class="scroll wrap" href="#features"><span>↓</span> Scroll to explore</a>
+      <div class="timer" role="group" aria-label="Quick focus timer">
+        <button id="play" aria-label="Start timer"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></button>
+        <div><small id="status" aria-live="polite">Focus session</small><div role="timer" id="time">25:00</div></div>
+        <button id="reset" aria-label="Reset timer"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+      </div>
     </section>
 
-    <section class="product wrap" aria-labelledby="product-heading">
-      <div class="product-copy"><h2 id="product-heading">A place to do<br>your work.</h2><p>See what’s due, open the timer, and get started. Mob remembers what you finished and the day you finished it.</p><a class="text-link editorial-link" href="https://mckindobsidian-oss.github.io/Mob/#tasks">Open the calendar <span aria-hidden="true">↗</span></a></div>
+    <section id="features" class="product wrap" aria-labelledby="product-heading">
+      <div class="product-copy"><small>01 &nbsp; / &nbsp; Workspace</small><h2 id="product-heading">Your day,<br><em>in one place.</em></h2><p>See what’s due, open the timer, and get started. Mob remembers what you finished and the day you finished it.</p><a class="text-link editorial-link" href="https://usemob.netlify.app/#tasks">Open the calendar <span aria-hidden="true">↗</span></a></div>
       <img id="workspace-preview" src="assets/workspace.webp" srcset="assets/workspace-660.webp 660w, assets/workspace.webp 1200w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1180px) 61vw, 700px" draggable="false" decoding="async" width="1200" height="820" alt="Mob Today workspace showing tasks, a focus timer, and achievements" loading="lazy">
     </section>
-    <section class="feature-story wrap" aria-labelledby="garden-heading">
-      <div class="coast"><img src="assets/shoreline.jpg" srcset="assets/shoreline-660.webp 660w, assets/shoreline.jpg 960w" sizes="(max-width: 760px) calc(100vw - 36px), 620px" draggable="false" decoding="async" width="960" height="540" alt="Quiet waves from Mob’s Focus background" loading="lazy"><span>Focus mode</span></div>
-      <div><h2 id="garden-heading">Grow a garden<br>one session at a time.</h2><p>Every finished Pomodoro plants a tree. Visit your garden to see what grew, check your streak, or look back on your year in 2026 Wrapped.</p></div>
+    <section id="garden" class="feature-story wrap" aria-labelledby="garden-heading">
+      <img src="assets/seed.webp" alt="A young oak growing in sunlight" width="1536" height="1024" loading="lazy">
+      <div><small>02 &nbsp; / &nbsp; Focus garden</small><h2 id="garden-heading">Watch your<br><em>garden grow.</em></h2><p>Each Pomodoro you finish plants a tree in Mob. Visit your garden to see your streak and look back on the time you spent focusing.</p></div>
     </section>
     <section class="features wrap" aria-label="What you can do with Mob">
-      <article>
+      <article class="benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 15l3 3 5-5"/></svg>
         <h2>Plan your day.</h2>
-        <p>Keep tasks, deadlines, and your calendar together. Sign in to sync your tasks across devices.</p>
+        <p>Organize tasks by project and see deadlines alongside your calendar.</p>
       </article>
-      <article>
+      <article class="benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4m4-9v14m5-16v18m5-14v10m4-7v4"/></svg>
         <h2>Set the mood.</h2>
         <p>Loop a rain recording, bring a Spotify playlist, or work beside the shoreline in fullscreen.</p>
       </article>
-      <article>
-        <h2>Pick up on another device.</h2>
+      <article class="benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10a8 8 0 0 1 14-3l2 3m0-6v6h-6M20 14a8 8 0 0 1-14 3l-2-3m0 6v-6h6"/></svg>
+        <h2>Sync devices.</h2>
         <p>Sign in to bring your tasks, focus history, garden, and custom wallpaper across devices.</p>
       </article>
-      <article>
-        <h2>See where time goes.</h2>
-        <p>Flow records foreground Windows apps and active browser tabs when tracking is on. Use the dashboard to review that time and set limits.</p>
+      <article class="benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V9m7 11V4m7 16v-7"/></svg>
+        <h2>Review screen time.</h2>
+        <p>Turn on Flow to track active tabs and Windows apps, then set limits.</p>
       </article>
     </section>
 
     <section class="downloads" id="downloads" aria-labelledby="downloads-title">
       <div class="wrap download-layout">
         <div class="download-intro">
-          <h2 id="downloads-title">Take Mob<br>with you.</h2>
+          <h2 id="downloads-title">Take Mob<br><em>with you.</em></h2>
           <p>Open Mob in your browser, or download the app for your device.</p>
-          <a class="button primary app-link" href="https://mckindobsidian-oss.github.io/Mob/">Use Mob on the web <span aria-hidden="true">↗</span></a>
+          <a class="button primary app-link" href="https://usemob.netlify.app/">Use Mob on the web <span aria-hidden="true">↗</span></a>
         </div>
         <div class="download-list">
           <article class="download-row">
@@ -117,6 +119,8 @@
     <nav aria-label="Legal"><a href="https://mckindobsidian-oss.github.io/Mob/privacy.html">Privacy</a> <a href="https://mckindobsidian-oss.github.io/Mob/terms.html">Terms of use</a> <a href="https://mckindobsidian-oss.github.io/Mob/metiq-credits.html">Credits</a></nav>
     <small>© <span id="year">2026</span> Mob</small>
   </footer>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=3" defer></script>
 </body>
 </html>
+
+
